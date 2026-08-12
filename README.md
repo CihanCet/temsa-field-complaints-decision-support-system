@@ -2,7 +2,7 @@
 
 Python, SQLite, 8D, Balık Kılçığı, TRIZ ve Power BI kullanılarak geliştirilen; saha şikâyetlerinin kaydedilmesini, analiz edilmesini, kök nedenlerinin değerlendirilmesini, çözüm önerilerinin önceliklendirilmesini ve 8D süreci boyunca takip edilmesini sağlayan bütünleşik karar destek projesi.
 
-\---
+---
 
 ## İçindekiler
 
@@ -26,7 +26,7 @@ Python, SQLite, 8D, Balık Kılçığı, TRIZ ve Power BI kullanılarak gelişti
 18. [Sınırlamalar](#sınırlamalar)
 19. [Geliştirme Fikirleri](#geliştirme-fikirleri)
 
-\---
+---
 
 ## Proje Hakkında
 
@@ -60,11 +60,11 @@ Aksiyon, doğrulama ve kapanış
 Power BI karar destek raporu
 ```
 
-\---
+---
 
 ## Önemli Veri Uyarısı
 
-> \\\\\\\*\\\\\\\*Bu projede gerçek TEMSA saha şikâyetleri veya gerçek müşteri verileri kullanılmamaktadır.\\\\\\\*\\\\\\\*
+> **Bu projede gerçek TEMSA saha şikâyetleri veya gerçek müşteri verileri kullanılmamaktadır.**
 
 Araç model adları anonimleştirilmiştir. Şikâyet kayıtları, arıza dağılımları, açıklamalar, tarihler, önem seviyeleri, kök nedenler, güven puanları, çözüm etkililik puanları, tekrar bilgileri ve diğer süreç değerleri proje amacıyla kontrollü biçimde oluşturulmuş sentetik verilerdir.
 
@@ -84,7 +84,7 @@ README, sunum veya raporlarda kullanılabilecek uygun ifade:
 
 > Bu projedeki analizler kontrollü olarak oluşturulan sentetik veri setine dayanmaktadır ve gerçek TEMSA saha verilerini temsil etmemektedir.
 
-\---
+---
 
 ## Projenin Amacı
 
@@ -103,7 +103,7 @@ Sistem aşağıdaki sorulara cevap vermeyi hedefler:
 * Problemin tekrarını önlemek için hangi sistematik önlem tanımlanmıştır?
 * TRIZ çelişki matrisi hangi yaratıcı problem çözme prensiplerini önermektedir?
 
-\---
+---
 
 ## Temel Özellikler
 
@@ -159,7 +159,7 @@ D8 Vaka Kapanışı
 
 Şikâyet, arıza türü, kök neden, çözüm, 8D adımı, aksiyon, değerlendirme ve TRIZ sonuçları ayrı veri tabloları hâlinde Power BI’a aktarılır.
 
-\---
+---
 
 ## Kullanılan Teknolojiler
 
@@ -185,11 +185,11 @@ matplotlib
 
 `sqlite3`, `pathlib`, `datetime`, `random` ve `csv` Python standart kütüphanesinden kullanılır.
 
-\---
+---
 
 ## Sistem Mimarisi
 
-### 1\. Veri üretim katmanı
+### 1. Veri üretim katmanı
 
 Sentetik veri üretim kuralları şu unsurları birlikte değerlendirir:
 
@@ -206,7 +206,7 @@ Sentetik veri üretim kuralları şu unsurları birlikte değerlendirir:
 
 Rastgele üretim tamamen başıboş değildir. Ağırlık tabloları ve doğrulama fonksiyonları sayesinde kategori–arıza türü, arıza türü–kök neden ve kök neden–çözüm ilişkileri mantıksal olarak sınırlandırılır.
 
-### 2\. Veritabanı katmanı
+### 2. Veritabanı katmanı
 
 Veriler SQLite üzerinde normalleştirilmiş tablolarda tutulur. Yabancı anahtarlar ve `CHECK` kısıtları sayesinde aşağıdaki türde hatalar engellenir:
 
@@ -218,7 +218,7 @@ Veriler SQLite üzerinde normalleştirilmiş tablolarda tutulur. Yabancı anahta
 * tamamlanma tarihinin başlangıç tarihinden önce olması,
 * D8’e gelmeden vakanın kapatılması.
 
-### 3\. Analiz katmanı
+### 3. Analiz katmanı
 
 Python ve SQL ile şu analizler gerçekleştirilir:
 
@@ -235,11 +235,11 @@ Python ve SQL ile şu analizler gerçekleştirilir:
 * aksiyon ve doğrulama durumu,
 * TRIZ çelişki ve portföy analizi.
 
-### 4\. Raporlama katmanı
+### 4. Raporlama katmanı
 
 Analiz sonuçları UTF-8 BOM biçiminde CSV dosyalarına aktarılır. Bu dosyalar Power BI veri modeli tarafından kullanılır.
 
-\---
+---
 
 ## Veri Modeli
 
@@ -247,39 +247,39 @@ Analiz sonuçları UTF-8 BOM biçiminde CSV dosyalarına aktarılır. Bu dosyala
 
 |Tablo|Görevi|
 |-|-|
-|`system\\\\\\\_parameters`|Referans tarihi gibi merkezi sistem parametreleri|
-|`vehicle\\\\\\\_models`|Araç modeli ve araç tipi bilgileri|
-|`complaint\\\\\\\_categories`|Şikâyet kategorileri|
-|`failure\\\\\\\_modes`|Kategoriye bağlı gözlenen arıza türleri ve etki puanları|
+|`system_parameters`|Referans tarihi gibi merkezi sistem parametreleri|
+|`vehicle_models`|Araç modeli ve araç tipi bilgileri|
+|`complaint_categories`|Şikâyet kategorileri|
+|`failure_modes`|Kategoriye bağlı gözlenen arıza türleri ve etki puanları|
 |`complaints`|Ana saha şikâyeti kayıtları|
-|`root\\\\\\\_causes`|Kök neden kataloğu|
+|`root_causes`|Kök neden kataloğu|
 |`solutions`|Çözüm kataloğu|
-|`complaint\\\\\\\_root\\\\\\\_causes`|Şikâyet–kök neden ilişkisi ve güven puanı|
-|`root\\\\\\\_cause\\\\\\\_solutions`|Kök neden–çözüm ilişkisi ve etkililik puanı|
+|`complaint_root_causes`|Şikâyet–kök neden ilişkisi ve güven puanı|
+|`root_cause_solutions`|Kök neden–çözüm ilişkisi ve etkililik puanı|
 
 ### 8D tabloları
 
 |Tablo|Görevi|
 |-|-|
-|`eight\\\\\\\_d\\\\\\\_cases`|Her şikâyete ait 8D vakası, mevcut aşama ve kapanış bilgisi|
-|`eight\\\\\\\_d\\\\\\\_steps`|Her vaka için D1–D8 adımları, durumlar ve tarihler|
-|`eight\\\\\\\_d\\\\\\\_team\\\\\\\_members`|Vaka ekibi, departman, rol ve takım lideri bilgisi|
-|`eight\\\\\\\_d\\\\\\\_assessments`|Marka, güvenlik, VOR, teslimat, satış, maliyet, kalite, sıklık ve tekrar değerlendirmeleri|
-|`eight\\\\\\\_d\\\\\\\_actions`|D3, D5, D6 ve D7 aksiyonları|
-|`eight\\\\\\\_d\\\\\\\_root\\\\\\\_cause\\\\\\\_analysis`|D4 kök neden analizi, Balık Kılçığı dalı ve doğrulama sonucu|
+|`eight_d_cases`|Her şikâyete ait 8D vakası, mevcut aşama ve kapanış bilgisi|
+|`eight_d_steps`|Her vaka için D1–D8 adımları, durumlar ve tarihler|
+|`eight_d_team_members`|Vaka ekibi, departman, rol ve takım lideri bilgisi|
+|`eight_d_assessments`|Marka, güvenlik, VOR, teslimat, satış, maliyet, kalite, sıklık ve tekrar değerlendirmeleri|
+|`eight_d_actions`|D3, D5, D6 ve D7 aksiyonları|
+|`eight_d_root_cause_analysis`|D4 kök neden analizi, Balık Kılçığı dalı ve doğrulama sonucu|
 
 ### TRIZ tabloları
 
 |Tablo|Görevi|
 |-|-|
-|`triz\\\\\\\_principles`|40 TRIZ prensibi|
-|`triz\\\\\\\_engineering\\\\\\\_parameters`|Klasik 39 mühendislik parametresi|
-|`triz\\\\\\\_contradiction\\\\\\\_matrix\\\\\\\_cells`|39 × 39 çelişki matrisi hücreleri|
-|`triz\\\\\\\_contradiction\\\\\\\_matrix\\\\\\\_principles`|Matris hücreleri ile önerilen prensiplerin ilişkisi|
-|`eight\\\\\\\_d\\\\\\\_triz\\\\\\\_analysis`|Vaka, kök neden ve çelişki seviyesinde TRIZ değerlendirmesi|
-|`eight\\\\\\\_d\\\\\\\_triz\\\\\\\_case\\\\\\\_portfolio`|Vaka seviyesinde birleştirilmiş TRIZ prensip portföyü|
+|`triz_principles`|40 TRIZ prensibi|
+|`triz_engineering_parameters`|Klasik 39 mühendislik parametresi|
+|`triz_contradiction_matrix_cells`|39 × 39 çelişki matrisi hücreleri|
+|`triz_contradiction_matrix_principles`|Matris hücreleri ile önerilen prensiplerin ilişkisi|
+|`eight_d_triz_analysis`|Vaka, kök neden ve çelişki seviyesinde TRIZ değerlendirmesi|
+|`eight_d_triz_case_portfolio`|Vaka seviyesinde birleştirilmiş TRIZ prensip portföyü|
 
-\---
+---
 
 ## Şikâyet ve 8D Süreç Mantığı
 
@@ -341,7 +341,7 @@ Bir vaka yalnızca aşağıdaki koşullar sağlandığında kapatılır:
 
 Kapanış sırasında vaka özeti ve ekip katkı notu oluşturulur.
 
-\---
+---
 
 ## Kök Neden, Balık Kılçığı ve TRIZ Entegrasyonu
 
@@ -371,12 +371,12 @@ TRIZ modülü aşağıdaki bilgi kaynaklarını kullanır:
 Her teknik çelişkide iyileştirilmek istenen parametre ile kötüleşebilecek parametre belirlenir. Matrisin önerdiği prensipler aşağıdaki bileşenlerle değerlendirilir:
 
 ```text
-TRIZ relevance\\\\\\\_score =
-    matrix\\\\\\\_support\\\\\\\_score × 0.20
-  + (contradiction\\\\\\\_fit / 5) × 0.25
-  + (root\\\\\\\_cause\\\\\\\_fit / 5) × 0.25
-  + (solution\\\\\\\_compatibility / 5) × 0.15
-  + (recurrence\\\\\\\_prevention / 5) × 0.15
+TRIZ relevance_score =
+    matrix_support_score × 0.20
+  + (contradiction_fit / 5) × 0.25
+  + (root_cause_fit / 5) × 0.25
+  + (solution_compatibility / 5) × 0.15
+  + (recurrence_prevention / 5) × 0.15
 ```
 
 Bu puan **klasik TRIZ metodolojisinin standart bir puanı değildir**. Proje kapsamında, matris önerilerini açıklanabilir ve sıralanabilir hâle getirmek için geliştirilmiş yardımcı bir değerlendirmedir.
@@ -395,15 +395,15 @@ Aynı prensip farklı teknik çelişkilerde tekrar önerilebileceği için ikinc
 
 Vaka seviyesinde prensipler:
 
-* `CASE\\\\\\\_PRIMARY`,
-* `CASE\\\\\\\_SUPPORTING`,
-* `CASE\\\\\\\_CANDIDATE`
+* `CASE_PRIMARY`,
+* `CASE_SUPPORTING`,
+* `CASE_CANDIDATE`
 
 olarak sınıflandırılır.
 
 TRIZ, mevcut çözüm kataloğunun yerine geçmez. Teknik çözüm yönü sağlar ve D5 kalıcı aksiyon açıklamasını zenginleştirir.
 
-\---
+---
 
 ## Çözüm Öneri ve Önceliklendirme Modeli
 
@@ -412,9 +412,9 @@ TRIZ, mevcut çözüm kataloğunun yerine geçmez. Teknik çözüm yönü sağla
 Arıza türünün güvenlik ve müşteri etkisi aşağıdaki formülle birleştirilir:
 
 ```text
-combined\\\\\\\_impact\\\\\\\_score =
-    safety\\\\\\\_impact\\\\\\\_score × 0.70
-  + customer\\\\\\\_impact\\\\\\\_score × 0.30
+combined_impact_score =
+    safety_impact_score × 0.70
+  + customer_impact_score × 0.30
 ```
 
 Güvenlik etkisine daha yüksek ağırlık verilmiştir.
@@ -424,12 +424,12 @@ Güvenlik etkisine daha yüksek ağırlık verilmiştir.
 Bir çözümün belirli bir şikâyet için uygunluğu:
 
 ```text
-recommendation\\\\\\\_score =
-    confidence\\\\\\\_score × effectiveness\\\\\\\_score
+recommendation_score =
+    confidence_score × effectiveness_score
 ```
 
-* `confidence\\\\\\\_score`: Şikâyet ile kök neden arasındaki ilişkinin güveni
-* `effectiveness\\\\\\\_score`: Kök neden ile çözüm arasındaki ilişkinin etkililiği
+* `confidence_score`: Şikâyet ile kök neden arasındaki ilişkinin güveni
+* `effectiveness_score`: Kök neden ile çözüm arasındaki ilişkinin etkililiği
 
 Her şikâyet için en yüksek öneri puanına sahip çözüm seçilir.
 
@@ -438,8 +438,8 @@ Her şikâyet için en yüksek öneri puanına sahip çözüm seçilir.
 Çözümün uygunluğu ile arıza türünün etkisi birleştirilir:
 
 ```text
-decision\\\\\\\_priority\\\\\\\_score =
-    recommendation\\\\\\\_score × combined\\\\\\\_impact\\\\\\\_score
+decision_priority_score =
+    recommendation_score × combined_impact_score
 ```
 
 Bu değer, çözüm önerisi güçlü ve etkisi yüksek şikâyetlerin daha üst sırada değerlendirilmesini sağlar.
@@ -448,7 +448,7 @@ Eşitlik durumunda etkililik puanı, güven puanı ve çözüm adı gibi determi
 
 > TRIZ uygunluk puanı çözüm öneri formülüne doğrudan eklenmez. TRIZ, D5 aşamasında teknik çözüm yönü ve açıklanabilir mühendislik rehberi olarak kullanılır.
 
-\---
+---
 
 ## Power BI Raporu
 
@@ -482,57 +482,57 @@ Power BI veri modeli şu ana CSV gruplarını kullanır:
 * TRIZ çelişki analizi,
 * TRIZ vaka portföyü.
 
-\---
+---
 
 ## Proje Klasör Yapısı
 
 Aşağıdaki yapı sürüm numarası veya parantezli indirme ekleri kaldırılmış, düzenli depo yapısını göstermektedir:
 
 ```text
-TEMSA\\\\\\\_FIELD\\\\\\\_PROJECT/
+TEMSA_FIELD_PROJECT/
 │
 ├── database/
-│   └── field\\\\\\\_complaints.db
+│   └── field_complaints.db
 │
 ├── outputs/
 │   ├── graphs/
-│   ├── complaints\\\\\\\_for\\\\\\\_analysis.csv
-│   ├── priority\\\\\\\_solution\\\\\\\_recommendations.csv
-│   ├── powerbi\\\\\\\_main\\\\\\\_table.csv
-│   ├── powerbi\\\\\\\_8d\\\\\\\_cases.csv
-│   ├── powerbi\\\\\\\_8d\\\\\\\_steps.csv
-│   ├── powerbi\\\\\\\_8d\\\\\\\_actions.csv
-│   ├── powerbi\\\\\\\_8d\\\\\\\_root\\\\\\\_cause\\\\\\\_analysis.csv
-│   ├── powerbi\\\\\\\_triz\\\\\\\_analysis.csv
-│   └── powerbi\\\\\\\_triz\\\\\\\_case\\\\\\\_portfolio.csv
+│   ├── complaints_for_analysis.csv
+│   ├── priority_solution_recommendations.csv
+│   ├── powerbi_main_table.csv
+│   ├── powerbi_8d_cases.csv
+│   ├── powerbi_8d_steps.csv
+│   ├── powerbi_8d_actions.csv
+│   ├── powerbi_8d_root_cause_analysis.csv
+│   ├── powerbi_triz_analysis.csv
+│   └── powerbi_triz_case_portfolio.csv
 │
 ├── src/
-│   ├── project\\\\\\\_config.py
-│   ├── database\\\\\\\_setup.py
-│   ├── 1\\\\\\\_insert\\\\\\\_sample\\\\\\\_data.py
-│   ├── 2\\\\\\\_insert\\\\\\\_8d\\\\\\\_sample\\\\\\\_data.py
-│   ├── 3\\\\\\\_insert\\\\\\\_8d\\\\\\\_steps.py
-│   ├── 4\\\\\\\_insert\\\\\\\_8d\\\\\\\_team\\\\\\\_data.py
-│   ├── \\\\\\\[8D assessment, D3 ve D4 veri üretim dosyaları]
-│   ├── 8\\\\\\\_insert\\\\\\\_triz\\\\\\\_analysis.py
-│   ├── 9\\\\\\\_insert\\\\\\\_d5\\\\\\\_action\\\\\\\_data.py
-│   ├── 10\\\\\\\_insert\\\\\\\_d6\\\\\\\_verification\\\\\\\_data.py
-│   ├── 11\\\\\\\_insert\\\\\\\_d7\\\\\\\_preventive\\\\\\\_action\\\\\\\_data.py
-│   ├── 12\\\\\\\_insert\\\\\\\_d8\\\\\\\_closure\\\\\\\_data.py
-│   ├── 13\\\\\\\_final\\\\\\\_database\\\\\\\_validation.py
-│   ├── triz\\\\\\\_knowledge\\\\\\\_base.py
-│   ├── triz\\\\\\\_contradiction\\\\\\\_matrix.csv
-│   ├── python\\\\\\\_analysis.py
-│   ├── solution\\\\\\\_recommendation.py
-│   ├── powerbi\\\\\\\_export.py
-│   └── powerbi\\\\\\\_8d\\\\\\\_export.py
+│   ├── project_config.py
+│   ├── database_setup.py
+│   ├── 1_insert_sample_data.py
+│   ├── 2_insert_8d_sample_data.py
+│   ├── 3_insert_8d_steps.py
+│   ├── 4_insert_8d_team_data.py
+│   ├── [8D assessment, D3 ve D4 veri üretim dosyaları]
+│   ├── 8_insert_triz_analysis.py
+│   ├── 9_insert_d5_action_data.py
+│   ├── 10_insert_d6_verification_data.py
+│   ├── 11_insert_d7_preventive_action_data.py
+│   ├── 12_insert_d8_closure_data.py
+│   ├── 13_final_database_validation.py
+│   ├── triz_knowledge_base.py
+│   ├── triz_contradiction_matrix.csv
+│   ├── python_analysis.py
+│   ├── solution_recommendation.py
+│   ├── powerbi_export.py
+│   └── powerbi_8d_export.py
 │
 ├── TemsaFieldComplaintsDashboard.pbix
 ├── requirements.txt
 └── README.md
 ```
 
-\---
+---
 
 ## Kurulum
 
@@ -546,7 +546,7 @@ TEMSA\\\\\\\_FIELD\\\\\\\_PROJECT/
 
 ```bash
 git clone <repository-url>
-cd TEMSA\\\\\\\_FIELD\\\\\\\_PROJECT
+cd TEMSA_FIELD_PROJECT
 ```
 
 ### Sanal ortam oluşturma
@@ -555,7 +555,7 @@ Windows:
 
 ```bash
 python -m venv .venv
-.venv\\\\\\\\Scripts\\\\\\\\activate
+.venv\Scripts\activate
 ```
 
 Linux/macOS:
@@ -579,186 +579,186 @@ pip install -r requirements.txt
 
 ### Proje ayarları
 
-`project\\\\\\\_config.py` içinde en az şu parametrelerin tanımlı olması gerekir:
+`project_config.py` içinde en az şu parametrelerin tanımlı olması gerekir:
 
 ```python
-RANDOM\\\\\\\_SEED
-DATA\\\\\\\_START\\\\\\\_DATE
-DATA\\\\\\\_END\\\\\\\_DATE
-REFERENCE\\\\\\\_DATE
+RANDOM_SEED
+DATA_START_DATE
+DATA_END_DATE
+REFERENCE_DATE
 ```
 
-`REFERENCE\\\\\\\_DATE`, sentetik süreç yaşı, açık vaka süreleri, 8D ilerlemesi ve Power BI zaman hesaplamaları için merkezi referans tarihidir. Mevcut veritabanı anlık görüntüsünde sistem referans tarihi **2026-06-30** olarak kayıtlıdır.
+`REFERENCE_DATE`, sentetik süreç yaşı, açık vaka süreleri, 8D ilerlemesi ve Power BI zaman hesaplamaları için merkezi referans tarihidir. Mevcut veritabanı anlık görüntüsünde sistem referans tarihi **2026-06-30** olarak kayıtlıdır.
 
-\---
+---
 
 ## Çalıştırma Sırası
 
 Dosyalar birbirine bağlı olduğu için sıra önemlidir. Eski ustaların dediği gibi: temel sağlam değilse çatı Power BI olsa da eğri durur.
 
-### 1\. Veritabanı şemasını oluşturma
+### 1. Veritabanı şemasını oluşturma
 
 ```bash
-python src/database\\\\\\\_setup.py
+python src/database_setup.py
 ```
 
-### 2\. Temel sentetik veriyi üretme
+### 2. Temel sentetik veriyi üretme
 
 ```bash
-python src/1\\\\\\\_insert\\\\\\\_sample\\\\\\\_data.py
+python src/1_insert_sample_data.py
 ```
 
 Bu aşama araç modelleri, kategoriler, arıza türleri, şikâyetler, kök nedenler, çözümler ve ilişki tablolarını oluşturur.
 
-### 3\. 8D vakalarını oluşturma
+### 3. 8D vakalarını oluşturma
 
 ```bash
-python src/2\\\\\\\_insert\\\\\\\_8d\\\\\\\_sample\\\\\\\_data.py
+python src/2_insert_8d_sample_data.py
 ```
 
 Her şikâyet için bir 8D vakası açılır ve şikâyet durumu, yaş ve önem seviyesine göre mevcut disiplin belirlenir.
 
-### 4\. D1–D8 adımlarını oluşturma
+### 4. D1–D8 adımlarını oluşturma
 
 ```bash
-python src/3\\\\\\\_insert\\\\\\\_8d\\\\\\\_steps.py
+python src/3_insert_8d_steps.py
 ```
 
 Her vaka için sekiz adım oluşturulur. Mevcut adımdan önceki adımlar tamamlandı, mevcut adım devam ediyor, sonraki adımlar başlanmadı olarak işaretlenir.
 
-### 5\. 8D ekiplerini oluşturma
+### 5. 8D ekiplerini oluşturma
 
 ```bash
-python src/4\\\\\\\_insert\\\\\\\_8d\\\\\\\_team\\\\\\\_data.py
+python src/4_insert_8d_team_data.py
 ```
 
 Kategoriye ve önem seviyesine göre vaka lideri, teknik ekip, Kalite ve Servis rolleri atanır.
 
-### 6\. Değerlendirme, D3 ve D4 verilerini oluşturma
+### 6. Değerlendirme, D3 ve D4 verilerini oluşturma
 
 Bu aşamada vaka etki değerlendirmeleri, geçici aksiyonlar ve kök neden doğrulama kayıtları üretilir. İlgili dosyalar proje deposundaki sıra numaralarına göre çalıştırılmalıdır.
 
-### 7\. TRIZ analizini oluşturma
+### 7. TRIZ analizini oluşturma
 
 ```bash
-python src/8\\\\\\\_insert\\\\\\\_triz\\\\\\\_analysis.py
+python src/8_insert_triz_analysis.py
 ```
 
 TRIZ tabloları, klasik çelişki matrisi, çelişki seviyesi değerlendirmeleri ve vaka portföyü yeniden oluşturulur.
 
-### 8\. D5 kalıcı aksiyonlarını oluşturma
+### 8. D5 kalıcı aksiyonlarını oluşturma
 
 ```bash
-python src/9\\\\\\\_insert\\\\\\\_d5\\\\\\\_action\\\\\\\_data.py
+python src/9_insert_d5_action_data.py
 ```
 
 Doğrulanmış kök neden, çözüm öneri puanı ve seçilmiş TRIZ yaklaşımları kullanılarak kalıcı düzeltici aksiyon oluşturulur.
 
-### 9\. D6 doğrulama kayıtlarını oluşturma
+### 9. D6 doğrulama kayıtlarını oluşturma
 
 ```bash
-python src/10\\\\\\\_insert\\\\\\\_d6\\\\\\\_verification\\\\\\\_data.py
+python src/10_insert_d6_verification_data.py
 ```
 
 Çözüm türüne uygun doğrulama yöntemi ve kabul kriteri oluşturulur.
 
-### 10\. D7 önleyici aksiyonlarını oluşturma
+### 10. D7 önleyici aksiyonlarını oluşturma
 
 ```bash
-python src/11\\\\\\\_insert\\\\\\\_d7\\\\\\\_preventive\\\\\\\_action\\\\\\\_data.py
+python src/11_insert_d7_preventive_action_data.py
 ```
 
 Kök nedenin tekrarını azaltacak bakım, kontrol, kalibrasyon, montaj veya yazılım standardı tanımlanır.
 
-### 11\. D8 kapanışlarını oluşturma
+### 11. D8 kapanışlarını oluşturma
 
 ```bash
-python src/12\\\\\\\_insert\\\\\\\_d8\\\\\\\_closure\\\\\\\_data.py
+python src/12_insert_d8_closure_data.py
 ```
 
 Uygun vakalar için kapanış özeti ve ekip katkı notu oluşturulur.
 
-### 12\. Veritabanını doğrulama
+### 12. Veritabanını doğrulama
 
 ```bash
-python src/13\\\\\\\_final\\\\\\\_database\\\\\\\_validation.py
+python src/13_final_database_validation.py
 ```
 
 Her ana veri üretiminden sonra bu kontrolün çalıştırılması önerilir.
 
-### 13\. Analiz ve çözüm öneri çıktılarını üretme
+### 13. Analiz ve çözüm öneri çıktılarını üretme
 
 ```bash
-python src/python\\\\\\\_analysis.py
-python src/solution\\\\\\\_recommendation.py
+python src/python_analysis.py
+python src/solution_recommendation.py
 ```
 
-### 14\. Power BI veri dosyalarını üretme
+### 14. Power BI veri dosyalarını üretme
 
 ```bash
-python src/powerbi\\\\\\\_export.py
-python src/powerbi\\\\\\\_8d\\\\\\\_export.py
+python src/powerbi_export.py
+python src/powerbi_8d_export.py
 ```
 
-### 15\. Power BI raporunu yenileme
+### 15. Power BI raporunu yenileme
 
 `TemsaFieldComplaintsDashboard.pbix` dosyasını açın, CSV kaynak yollarını kendi proje klasörünüze göre düzenleyin ve **Refresh** işlemini çalıştırın.
 
-\---
+---
 
 ## Üretilen Çıktılar
 
 ### Ana analiz çıktıları
 
-* `complaints\\\\\\\_for\\\\\\\_analysis.csv`
-* `category\\\\\\\_summary.csv`
-* `failure\\\\\\\_mode\\\\\\\_summary.csv`
-* `status\\\\\\\_summary.csv`
-* `severity\\\\\\\_summary.csv`
-* `model\\\\\\\_summary.csv`
-* `monthly\\\\\\\_summary.csv`
-* `category\\\\\\\_pareto.csv`
-* `failure\\\\\\\_mode\\\\\\\_pareto.csv`
-* `root\\\\\\\_cause\\\\\\\_summary.csv`
-* `root\\\\\\\_cause\\\\\\\_pareto.csv`
-* `root\\\\\\\_cause\\\\\\\_count\\\\\\\_pareto.csv`
-* `root\\\\\\\_causes\\\\\\\_for\\\\\\\_analysis.csv`
-* `failure\\\\\\\_mode\\\\\\\_root\\\\\\\_cause\\\\\\\_summary.csv`
+* `complaints_for_analysis.csv`
+* `category_summary.csv`
+* `failure_mode_summary.csv`
+* `status_summary.csv`
+* `severity_summary.csv`
+* `model_summary.csv`
+* `monthly_summary.csv`
+* `category_pareto.csv`
+* `failure_mode_pareto.csv`
+* `root_cause_summary.csv`
+* `root_cause_pareto.csv`
+* `root_cause_count_pareto.csv`
+* `root_causes_for_analysis.csv`
+* `failure_mode_root_cause_summary.csv`
 
 ### Çözüm öneri çıktıları
 
-* `solution\\\\\\\_candidates.csv`
-* `top\\\\\\\_solution\\\\\\\_recommendations.csv`
-* `priority\\\\\\\_solution\\\\\\\_recommendations.csv`
-* `solution\\\\\\\_summary.csv`
-* `solution\\\\\\\_type\\\\\\\_summary.csv`
+* `solution_candidates.csv`
+* `top_solution_recommendations.csv`
+* `priority_solution_recommendations.csv`
+* `solution_summary.csv`
+* `solution_type_summary.csv`
 
 ### Power BI ana tablo çıktısı
 
-* `powerbi\\\\\\\_main\\\\\\\_table.csv`
+* `powerbi_main_table.csv`
 
 Bu tablo, şikâyet verisi ile seçilen en iyi kök neden–çözüm önerisini bire bir birleştirir.
 
 ### Power BI 8D ve TRIZ çıktıları
 
-* `powerbi\\\\\\\_8d\\\\\\\_cases.csv`
-* `powerbi\\\\\\\_8d\\\\\\\_steps.csv`
-* `powerbi\\\\\\\_8d\\\\\\\_actions.csv`
-* `powerbi\\\\\\\_8d\\\\\\\_root\\\\\\\_cause\\\\\\\_analysis.csv`
-* `powerbi\\\\\\\_triz\\\\\\\_analysis.csv`
-* `powerbi\\\\\\\_triz\\\\\\\_case\\\\\\\_portfolio.csv`
+* `powerbi_8d_cases.csv`
+* `powerbi_8d_steps.csv`
+* `powerbi_8d_actions.csv`
+* `powerbi_8d_root_cause_analysis.csv`
+* `powerbi_triz_analysis.csv`
+* `powerbi_triz_case_portfolio.csv`
 
-\---
+---
 
 ## Veri Kalitesi ve Doğrulama
 
-`13\\\\\\\_final\\\\\\\_database\\\\\\\_validation.py` veritabanını uçtan uca kontrol eder. Kontroller yalnızca satır sayısına bakmaz; süreç mantığını da doğrular.
+`13_final_database_validation.py` veritabanını uçtan uca kontrol eder. Kontroller yalnızca satır sayısına bakmaz; süreç mantığını da doğrular.
 
 Başlıca kontrol grupları:
 
 |Kontrol grubu|Örnek kontroller|
 |-|-|
-|SQLite bütünlüğü|`quick\\\\\\\_check`, yabancı anahtar ihlalleri|
+|SQLite bütünlüğü|`quick_check`, yabancı anahtar ihlalleri|
 |Temel sayılar|120 şikâyet, 120 vaka, vaka başına 8 adım|
 |Durum–8D uyumu|Doğrulama Bekliyor → D1–D3, İnceleniyor → D4–D7, Çözüldü → D8|
 |Tarih tutarlılığı|Çözüm ve tamamlanma tarihlerinin başlangıçtan önce olmaması|
@@ -766,13 +766,13 @@ Başlıca kontrol grupları:
 |Takım yapısı|Her vakada tam bir takım lideri|
 |D4 kök neden|D5 ve sonrası için doğrulanmış birincil kök neden|
 |TRIZ çelişki seviyesi|Her çelişkide tam bir PRIMARY ve en fazla iki SUPPORTING|
-|TRIZ vaka portföyü|Her uygun vakada tam bir CASE\_PRIMARY|
+|TRIZ vaka portföyü|Her uygun vakada tam bir CASE_PRIMARY|
 |Aksiyon zinciri|D3, D5, D6 ve D7 aksiyon sayılarının ulaşılan vaka sayılarıyla uyumu|
 |D8 kapanış|Kapanış özeti, ekip notu ve tamamlanmış D7 aksiyonu|
 
 Mevcut veritabanı üzerinde **44 kontrolün tamamı başarıyla geçmiştir** ve başarısız kontrol sayısı sıfırdır.
 
-\---
+---
 
 ## Mevcut Veri Seti Özeti
 
@@ -842,7 +842,7 @@ Aşağıdaki değerler yüklenen güncel SQLite veritabanı anlık görüntüsü
 |D6|Doğrulama Aksiyonu|103|
 |D7|Önleyici Aksiyon|100|
 
-\---
+---
 
 ## Sınırlamalar
 
@@ -854,7 +854,7 @@ Aşağıdaki değerler yüklenen güncel SQLite veritabanı anlık görüntüsü
 6. **Power BI kaynak yolları yereldir.** Proje başka bilgisayara taşındığında veri kaynağı yollarının güncellenmesi gerekir.
 7. **Makine öğrenmesi kullanılmamaktadır.** Çözüm önerileri kural tabanlı, ilişkisel ve açıklanabilir puanlama yöntemine dayanır.
 
-\---
+---
 
 ## Geliştirme Fikirleri
 
@@ -874,7 +874,7 @@ Aşağıdaki değerler yüklenen güncel SQLite veritabanı anlık görüntüsü
 * TRIZ çözüm konseptlerinin uzman onay süreciyle yönetilmesi
 * Sürümleme, değişiklik günlüğü ve veri sözlüğü eklenmesi
 
-\---
+---
 
 ## Proje Kazanımları
 
@@ -898,7 +898,7 @@ tek bir uçtan uca sistem içinde birleştirilmiştir.
 
 Projenin özü şudur: **şikâyeti yalnızca saymak değil, problemin izini kök nedenden kalıcı çözüme ve tekrarın önlenmesine kadar sürmek.**
 
-\---
+---
 
 ## Geliştirici
 
