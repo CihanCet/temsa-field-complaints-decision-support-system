@@ -1,0 +1,145 @@
+﻿complaint_id,complaint_date,category_name,failure_mode_name,safety_impact_score,customer_impact_score,combined_impact_score,severity_level,status,root_cause_name,cause_type,confidence_score,impact_weighted_confidence
+1,2025-07-02,HVAC,Yolcu hava kanallarında düşük hava debisi,2,4,2.6,Orta,İnceleniyor,HVAC sensörü ölçüm sapması,Sensör/Kalibrasyon,0.85,2.21
+2,2025-07-10,Yazılım ve Haberleşme,Yeniden başlatma sonrası kaybolan haberleşme hatası,3,3,3.0,Orta,Çözüldü,Kontrol ünitesi yazılım uyumsuzluğu,Yazılım/Haberleşme,0.94,2.82
+3,2025-07-14,Fren Sistemi,Fren pedalında sertlik veya gecikmeli tepki,5,5,5.0,Yüksek,Çözüldü,Düzensiz fren balatası aşınması,Bakım/Aşınma,0.97,4.85
+4,2025-07-22,Gövde ve İç Trim,Panel temas veya sürtünme sesi,1,3,1.6,Orta,Çözüldü,Panel temas ve tolerans problemi,Montaj/Tolerans,0.9,1.44
+5,2025-07-24,Motor ve Aktarma Sistemi,Tahrik sistemi sıcaklık veya soğutma uyarısı,5,5,5.0,Orta,Çözüldü,Soğutma devresi performans düşüşü,Termal/Akışkan,0.83,4.15
+6,2025-07-27,Motor ve Aktarma Sistemi,Aktarma bağlantısında titreşim,4,4,4.0,Orta,Çözüldü,Bağlantı elemanı tork yetersizliği,Montaj/Tolerans,0.78,3.12
+6,2025-07-27,Motor ve Aktarma Sistemi,Aktarma bağlantısında titreşim,4,4,4.0,Orta,Çözüldü,Aktarma bağlantısı ayar problemi,Mekanik,0.49,1.96
+7,2025-07-27,Elektrik ve Elektronik,Elektronik bileşende geçici enerji kesintisi,4,4,4.0,Yüksek,Çözüldü,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.82,3.28
+7,2025-07-27,Elektrik ve Elektronik,Elektronik bileşende geçici enerji kesintisi,4,4,4.0,Yüksek,Çözüldü,Kablo demeti temas problemi,Elektrik/Elektronik,0.62,2.48
+8,2025-07-27,Motor ve Aktarma Sistemi,Tahrik sistemi sıcaklık veya soğutma uyarısı,5,5,5.0,Yüksek,Çözüldü,Soğutma devresi performans düşüşü,Termal/Akışkan,0.9,4.5
+9,2025-08-02,Yazılım ve Haberleşme,Yeniden başlatma sonrası kaybolan haberleşme hatası,3,3,3.0,Düşük,Çözüldü,Düşük besleme gerilimi,Elektrik/Elektronik,0.94,2.82
+10,2025-08-04,Elektrik ve Elektronik,Yardımcı elektrik devresinde düzensiz çalışma,2,3,2.3,Orta,Çözüldü,Kablo demeti temas problemi,Elektrik/Elektronik,0.86,1.978
+11,2025-08-07,Elektrik ve Elektronik,Sensör besleme gerilimi uyarısı,3,3,3.0,Orta,Çözüldü,Kablo demeti temas problemi,Elektrik/Elektronik,0.75,2.25
+11,2025-08-07,Elektrik ve Elektronik,Sensör besleme gerilimi uyarısı,3,3,3.0,Orta,Çözüldü,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.53,1.59
+12,2025-08-09,Yazılım ve Haberleşme,Aralıklı CAN haberleşme kesintisi,4,4,4.0,Orta,Çözüldü,Haberleşme hattı sonlandırma problemi,Elektrik/Elektronik,0.88,3.52
+13,2025-08-17,Gövde ve İç Trim,Panel temas veya sürtünme sesi,1,3,1.6,Düşük,Çözüldü,Panel temas ve tolerans problemi,Montaj/Tolerans,0.9,1.44
+14,2025-08-21,Motor ve Aktarma Sistemi,Tahrik sistemi tepkisinde düzensizlik,4,5,4.3,Orta,Çözüldü,Tahrik sensörü sinyal kararsızlığı,Sensör/Kalibrasyon,0.81,3.483
+15,2025-08-30,Gövde ve İç Trim,Bağlantı gevşekliğine bağlı gövde sesi,2,4,2.6,Düşük,Çözüldü,Gevşek iç trim bağlantısı,Montaj/Tolerans,0.84,2.184
+16,2025-08-30,HVAC,Hedef kabin sıcaklığına geç ulaşılması,2,4,2.6,Orta,Çözüldü,Düşük soğutucu akışkan seviyesi,Termal/Akışkan,0.89,2.314
+17,2025-09-03,HVAC,Yetersiz kabin soğutma performansı,2,5,2.9,Orta,Çözüldü,HVAC filtresi tıkanıklığı,Bakım/Aşınma,0.94,2.726
+18,2025-09-07,Yazılım ve Haberleşme,Fonksiyonun yazılım komutuna gecikmeli veya hatalı tepki vermesi,4,4,4.0,Orta,Çözüldü,Kontrol ünitesi yazılım uyumsuzluğu,Yazılım/Haberleşme,0.77,3.08
+18,2025-09-07,Yazılım ve Haberleşme,Fonksiyonun yazılım komutuna gecikmeli veya hatalı tepki vermesi,4,4,4.0,Orta,Çözüldü,Haberleşme hattı sonlandırma problemi,Elektrik/Elektronik,0.51,2.04
+19,2025-09-09,Elektrik ve Elektronik,Aralıklı elektrik sistemi uyarısı,3,4,3.3,Orta,Çözüldü,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.88,2.904
+19,2025-09-09,Elektrik ve Elektronik,Aralıklı elektrik sistemi uyarısı,3,4,3.3,Orta,Çözüldü,Kablo demeti temas problemi,Elektrik/Elektronik,0.58,1.914
+20,2025-09-13,Gövde ve İç Trim,Bağlantı gevşekliğine bağlı gövde sesi,2,4,2.6,Orta,Çözüldü,Panel temas ve tolerans problemi,Montaj/Tolerans,0.72,1.872
+20,2025-09-13,Gövde ve İç Trim,Bağlantı gevşekliğine bağlı gövde sesi,2,4,2.6,Orta,Çözüldü,Bağlantı elemanı tork yetersizliği,Montaj/Tolerans,0.68,1.768
+21,2025-09-13,Elektrik ve Elektronik,Aralıklı elektrik sistemi uyarısı,3,4,3.3,Yüksek,İnceleniyor,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.87,2.871
+21,2025-09-13,Elektrik ve Elektronik,Aralıklı elektrik sistemi uyarısı,3,4,3.3,Yüksek,İnceleniyor,Düşük besleme gerilimi,Elektrik/Elektronik,0.46,1.518
+22,2025-09-14,Gövde ve İç Trim,İç trim titreşim veya tıkırtı sesi,1,4,1.9,Orta,Çözüldü,Gevşek iç trim bağlantısı,Montaj/Tolerans,0.93,1.767
+23,2025-09-18,Elektrik ve Elektronik,Elektronik bileşende geçici enerji kesintisi,4,4,4.0,Orta,Çözüldü,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.81,3.24
+23,2025-09-18,Elektrik ve Elektronik,Elektronik bileşende geçici enerji kesintisi,4,4,4.0,Orta,Çözüldü,Kablo demeti temas problemi,Elektrik/Elektronik,0.58,2.32
+24,2025-09-24,Motor ve Aktarma Sistemi,Aktarma bağlantısında titreşim,4,4,4.0,Orta,Çözüldü,Bağlantı elemanı tork yetersizliği,Montaj/Tolerans,0.78,3.12
+24,2025-09-24,Motor ve Aktarma Sistemi,Aktarma bağlantısında titreşim,4,4,4.0,Orta,Çözüldü,Aktarma bağlantısı ayar problemi,Mekanik,0.62,2.48
+25,2025-09-27,Gövde ve İç Trim,Bağlantı gevşekliğine bağlı gövde sesi,2,4,2.6,Orta,Çözüldü,Bağlantı elemanı tork yetersizliği,Montaj/Tolerans,0.91,2.366
+26,2025-09-28,Fren Sistemi,Düşük hızda anormal fren sesi,3,4,3.3,Orta,Çözüldü,Düzensiz fren balatası aşınması,Bakım/Aşınma,0.98,3.234
+27,2025-09-29,Yazılım ve Haberleşme,Aralıklı CAN haberleşme kesintisi,4,4,4.0,Orta,Çözüldü,CAN haberleşme kesintisi,Yazılım/Haberleşme,0.94,3.76
+28,2025-10-01,Gövde ve İç Trim,İç trim titreşim veya tıkırtı sesi,1,4,1.9,Orta,Çözüldü,Bağlantı elemanı tork yetersizliği,Montaj/Tolerans,0.81,1.539
+28,2025-10-01,Gövde ve İç Trim,İç trim titreşim veya tıkırtı sesi,1,4,1.9,Orta,Çözüldü,Gevşek iç trim bağlantısı,Montaj/Tolerans,0.57,1.083
+29,2025-10-01,Gövde ve İç Trim,Panel temas veya sürtünme sesi,1,3,1.6,Düşük,Çözüldü,Panel temas ve tolerans problemi,Montaj/Tolerans,0.85,1.36
+30,2025-10-02,Fren Sistemi,Tekrarlı frenlemede titreşim veya düzensiz tepki,5,5,5.0,Orta,Çözüldü,Fren hattı basınç sapması,Pnömatik/Hidrolik,0.96,4.8
+31,2025-10-06,Gövde ve İç Trim,İç trim titreşim veya tıkırtı sesi,1,4,1.9,Orta,Çözüldü,Gevşek iç trim bağlantısı,Montaj/Tolerans,0.92,1.748
+32,2025-10-07,Elektrik ve Elektronik,Elektronik bileşende geçici enerji kesintisi,4,4,4.0,Orta,Çözüldü,Kablo demeti temas problemi,Elektrik/Elektronik,0.91,3.64
+33,2025-10-14,Elektrik ve Elektronik,Elektronik bileşende geçici enerji kesintisi,4,4,4.0,Yüksek,Çözüldü,Düşük besleme gerilimi,Elektrik/Elektronik,0.93,3.72
+34,2025-10-16,Kapı Sistemi,Kapalı konum bilgisinin alınamaması,4,4,4.0,Orta,Çözüldü,Kapı sensörü hizasızlığı,Sensör/Kalibrasyon,0.96,3.84
+35,2025-10-27,Elektrik ve Elektronik,Gösterge veya kontrol panelinin geçici devre dışı kalması,4,5,4.3,Yüksek,Çözüldü,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.97,4.171
+36,2025-10-29,Fren Sistemi,Düşük hızda anormal fren sesi,3,4,3.3,Orta,Çözüldü,Düzensiz fren balatası aşınması,Bakım/Aşınma,0.74,2.442
+36,2025-10-29,Fren Sistemi,Düşük hızda anormal fren sesi,3,4,3.3,Orta,Çözüldü,Fren hattı basınç sapması,Pnömatik/Hidrolik,0.56,1.848
+37,2025-10-31,HVAC,Yetersiz kabin soğutma performansı,2,5,2.9,Orta,Çözüldü,HVAC filtresi tıkanıklığı,Bakım/Aşınma,0.83,2.407
+38,2025-11-02,Yazılım ve Haberleşme,Fonksiyonun yazılım komutuna gecikmeli veya hatalı tepki vermesi,4,4,4.0,Orta,İnceleniyor,Kontrol ünitesi yazılım uyumsuzluğu,Yazılım/Haberleşme,0.89,3.56
+38,2025-11-02,Yazılım ve Haberleşme,Fonksiyonun yazılım komutuna gecikmeli veya hatalı tepki vermesi,4,4,4.0,Orta,İnceleniyor,Haberleşme hattı sonlandırma problemi,Elektrik/Elektronik,0.51,2.04
+39,2025-11-03,Yazılım ve Haberleşme,Kontrol üniteleri arasında yazılım uyumsuzluğu,4,4,4.0,Yüksek,Çözüldü,Kontrol ünitesi yazılım uyumsuzluğu,Yazılım/Haberleşme,0.94,3.76
+40,2025-11-04,HVAC,Yetersiz kabin soğutma performansı,2,5,2.9,Düşük,Çözüldü,Düşük soğutucu akışkan seviyesi,Termal/Akışkan,0.89,2.581
+41,2025-11-08,HVAC,Yetersiz kabin soğutma performansı,2,5,2.9,Düşük,Çözüldü,Düşük soğutucu akışkan seviyesi,Termal/Akışkan,0.83,2.407
+42,2025-11-09,Fren Sistemi,Fren pedalında sertlik veya gecikmeli tepki,5,5,5.0,Orta,Çözüldü,Fren sensörü kalibrasyon problemi,Sensör/Kalibrasyon,0.96,4.8
+43,2025-11-11,Motor ve Aktarma Sistemi,Tahrik sistemi sıcaklık veya soğutma uyarısı,5,5,5.0,Yüksek,Çözüldü,Tahrik sensörü sinyal kararsızlığı,Sensör/Kalibrasyon,0.86,4.3
+44,2025-11-19,Yazılım ve Haberleşme,Fonksiyonun yazılım komutuna gecikmeli veya hatalı tepki vermesi,4,4,4.0,Yüksek,Çözüldü,Kontrol ünitesi yazılım uyumsuzluğu,Yazılım/Haberleşme,0.82,3.28
+45,2025-11-23,Gövde ve İç Trim,Bağlantı gevşekliğine bağlı gövde sesi,2,4,2.6,Orta,Çözüldü,Bağlantı elemanı tork yetersizliği,Montaj/Tolerans,0.84,2.184
+46,2025-11-23,Kapı Sistemi,Kapalı konum bilgisinin alınamaması,4,4,4.0,Yüksek,Çözüldü,Kapı mekanizması sürtünmesi,Mekanik,0.84,3.36
+47,2025-11-25,Elektrik ve Elektronik,Gösterge veya kontrol panelinin geçici devre dışı kalması,4,5,4.3,Yüksek,Çözüldü,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.94,4.042
+48,2025-11-29,Gövde ve İç Trim,Bağlantı gevşekliğine bağlı gövde sesi,2,4,2.6,Orta,Çözüldü,Bağlantı elemanı tork yetersizliği,Montaj/Tolerans,0.93,2.418
+49,2025-11-30,Gövde ve İç Trim,İç trim titreşim veya tıkırtı sesi,1,4,1.9,Düşük,Çözüldü,Panel temas ve tolerans problemi,Montaj/Tolerans,0.94,1.786
+50,2025-11-30,Gövde ve İç Trim,İç trim titreşim veya tıkırtı sesi,1,4,1.9,Orta,Çözüldü,Bağlantı elemanı tork yetersizliği,Montaj/Tolerans,0.83,1.577
+51,2025-12-04,Kapı Sistemi,Kapının kapanma komutuna tepki vermemesi,4,5,4.3,Orta,Çözüldü,Kapı mekanizması sürtünmesi,Mekanik,0.88,3.784
+52,2025-12-09,Motor ve Aktarma Sistemi,Motor veya tahrik sisteminde güç kaybı,5,5,5.0,Yüksek,Çözüldü,Aktarma bağlantısı ayar problemi,Mekanik,0.89,4.45
+53,2025-12-12,Elektrik ve Elektronik,Sensör besleme gerilimi uyarısı,3,3,3.0,Orta,Çözüldü,Düşük besleme gerilimi,Elektrik/Elektronik,0.94,2.82
+54,2025-12-14,Gövde ve İç Trim,İç trim titreşim veya tıkırtı sesi,1,4,1.9,Düşük,Çözüldü,Gevşek iç trim bağlantısı,Montaj/Tolerans,0.87,1.653
+55,2025-12-16,Motor ve Aktarma Sistemi,Tahrik sistemi sıcaklık veya soğutma uyarısı,5,5,5.0,Yüksek,Çözüldü,Tahrik sensörü sinyal kararsızlığı,Sensör/Kalibrasyon,0.93,4.65
+56,2025-12-17,Gövde ve İç Trim,İç trim titreşim veya tıkırtı sesi,1,4,1.9,Düşük,Çözüldü,Gevşek iç trim bağlantısı,Montaj/Tolerans,0.85,1.615
+57,2025-12-18,Gövde ve İç Trim,Bağlantı gevşekliğine bağlı gövde sesi,2,4,2.6,Orta,Çözüldü,Bağlantı elemanı tork yetersizliği,Montaj/Tolerans,0.92,2.392
+58,2025-12-18,Elektrik ve Elektronik,Gösterge veya kontrol panelinin geçici devre dışı kalması,4,5,4.3,Orta,Çözüldü,Kablo demeti temas problemi,Elektrik/Elektronik,0.83,3.569
+59,2025-12-20,Yazılım ve Haberleşme,Aralıklı CAN haberleşme kesintisi,4,4,4.0,Yüksek,Çözüldü,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.97,3.88
+60,2025-12-21,Gövde ve İç Trim,Bağlantı gevşekliğine bağlı gövde sesi,2,4,2.6,Yüksek,Çözüldü,Bağlantı elemanı tork yetersizliği,Montaj/Tolerans,0.81,2.106
+60,2025-12-21,Gövde ve İç Trim,Bağlantı gevşekliğine bağlı gövde sesi,2,4,2.6,Yüksek,Çözüldü,Gevşek iç trim bağlantısı,Montaj/Tolerans,0.58,1.508
+61,2026-01-06,Gövde ve İç Trim,Panel temas veya sürtünme sesi,1,3,1.6,Yüksek,Çözüldü,Gevşek iç trim bağlantısı,Montaj/Tolerans,0.82,1.312
+62,2026-01-13,Yazılım ve Haberleşme,Aralıklı CAN haberleşme kesintisi,4,4,4.0,Yüksek,İnceleniyor,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.9,3.6
+63,2026-01-14,HVAC,Yolcu hava kanallarında düşük hava debisi,2,4,2.6,Düşük,Çözüldü,HVAC filtresi tıkanıklığı,Bakım/Aşınma,0.97,2.522
+64,2026-01-19,HVAC,Yolcu hava kanallarında düşük hava debisi,2,4,2.6,Orta,İnceleniyor,HVAC filtresi tıkanıklığı,Bakım/Aşınma,0.83,2.158
+65,2026-01-21,Yazılım ve Haberleşme,Aralıklı CAN haberleşme kesintisi,4,4,4.0,Orta,Çözüldü,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.85,3.4
+66,2026-01-22,HVAC,Yetersiz kabin soğutma performansı,2,5,2.9,Orta,Çözüldü,Düşük soğutucu akışkan seviyesi,Termal/Akışkan,0.83,2.407
+66,2026-01-22,HVAC,Yetersiz kabin soğutma performansı,2,5,2.9,Orta,Çözüldü,HVAC filtresi tıkanıklığı,Bakım/Aşınma,0.56,1.624
+67,2026-01-25,Elektrik ve Elektronik,Aralıklı elektrik sistemi uyarısı,3,4,3.3,Yüksek,Çözüldü,Kablo demeti temas problemi,Elektrik/Elektronik,0.93,3.069
+68,2026-01-26,HVAC,Yetersiz kabin soğutma performansı,2,5,2.9,Orta,Çözüldü,HVAC sensörü ölçüm sapması,Sensör/Kalibrasyon,0.77,2.233
+68,2026-01-26,HVAC,Yetersiz kabin soğutma performansı,2,5,2.9,Orta,Çözüldü,Düşük soğutucu akışkan seviyesi,Termal/Akışkan,0.53,1.537
+69,2026-01-29,Motor ve Aktarma Sistemi,Motor veya tahrik sisteminde güç kaybı,5,5,5.0,Orta,Çözüldü,Tahrik sensörü sinyal kararsızlığı,Sensör/Kalibrasyon,0.81,4.05
+70,2026-02-01,Elektrik ve Elektronik,Yardımcı elektrik devresinde düzensiz çalışma,2,3,2.3,Düşük,Çözüldü,Düşük besleme gerilimi,Elektrik/Elektronik,0.81,1.863
+71,2026-02-05,Yazılım ve Haberleşme,Fonksiyonun yazılım komutuna gecikmeli veya hatalı tepki vermesi,4,4,4.0,Yüksek,Çözüldü,Kontrol ünitesi yazılım uyumsuzluğu,Yazılım/Haberleşme,0.86,3.44
+72,2026-02-05,HVAC,İklimlendirme sisteminin aralıklı devre dışı kalması,3,5,3.6,Yüksek,Çözüldü,HVAC sensörü ölçüm sapması,Sensör/Kalibrasyon,0.95,3.42
+73,2026-02-08,HVAC,İklimlendirme sisteminin aralıklı devre dışı kalması,3,5,3.6,Orta,Çözüldü,Düşük besleme gerilimi,Elektrik/Elektronik,0.95,3.42
+74,2026-02-11,HVAC,Hedef kabin sıcaklığına geç ulaşılması,2,4,2.6,Orta,Çözüldü,Düşük soğutucu akışkan seviyesi,Termal/Akışkan,0.77,2.002
+74,2026-02-11,HVAC,Hedef kabin sıcaklığına geç ulaşılması,2,4,2.6,Orta,Çözüldü,HVAC filtresi tıkanıklığı,Bakım/Aşınma,0.67,1.742
+75,2026-02-19,Fren Sistemi,Fren pedalında sertlik veya gecikmeli tepki,5,5,5.0,Yüksek,Çözüldü,Fren hattı basınç sapması,Pnömatik/Hidrolik,0.83,4.15
+76,2026-02-23,Yazılım ve Haberleşme,Kontrol üniteleri arasında yazılım uyumsuzluğu,4,4,4.0,Yüksek,Çözüldü,Kontrol ünitesi yazılım uyumsuzluğu,Yazılım/Haberleşme,0.96,3.84
+77,2026-02-23,HVAC,Hedef kabin sıcaklığına geç ulaşılması,2,4,2.6,Orta,İnceleniyor,HVAC sensörü ölçüm sapması,Sensör/Kalibrasyon,0.71,1.846
+77,2026-02-23,HVAC,Hedef kabin sıcaklığına geç ulaşılması,2,4,2.6,Orta,İnceleniyor,Düşük soğutucu akışkan seviyesi,Termal/Akışkan,0.46,1.196
+78,2026-02-25,HVAC,Hedef kabin sıcaklığına geç ulaşılması,2,4,2.6,Orta,Çözüldü,HVAC filtresi tıkanıklığı,Bakım/Aşınma,0.9,2.34
+79,2026-02-26,Yazılım ve Haberleşme,Kontrol üniteleri arasında yazılım uyumsuzluğu,4,4,4.0,Yüksek,Çözüldü,CAN haberleşme kesintisi,Yazılım/Haberleşme,0.8,3.2
+80,2026-03-01,Gövde ve İç Trim,İç trim titreşim veya tıkırtı sesi,1,4,1.9,Orta,Çözüldü,Gevşek iç trim bağlantısı,Montaj/Tolerans,0.91,1.729
+81,2026-03-01,Gövde ve İç Trim,Panel temas veya sürtünme sesi,1,3,1.6,Düşük,Çözüldü,Panel temas ve tolerans problemi,Montaj/Tolerans,0.94,1.504
+82,2026-03-04,Elektrik ve Elektronik,Sensör besleme gerilimi uyarısı,3,3,3.0,Orta,Çözüldü,Düşük besleme gerilimi,Elektrik/Elektronik,0.82,2.46
+83,2026-03-15,Elektrik ve Elektronik,Elektronik bileşende geçici enerji kesintisi,4,4,4.0,Orta,Çözüldü,Kablo demeti temas problemi,Elektrik/Elektronik,0.82,3.28
+84,2026-03-18,Fren Sistemi,Tekrarlı frenlemede titreşim veya düzensiz tepki,5,5,5.0,Yüksek,Çözüldü,Fren sensörü kalibrasyon problemi,Sensör/Kalibrasyon,0.92,4.6
+84,2026-03-18,Fren Sistemi,Tekrarlı frenlemede titreşim veya düzensiz tepki,5,5,5.0,Yüksek,Çözüldü,Fren hattı basınç sapması,Pnömatik/Hidrolik,0.57,2.85
+85,2026-03-22,Yazılım ve Haberleşme,Fonksiyonun yazılım komutuna gecikmeli veya hatalı tepki vermesi,4,4,4.0,Orta,İnceleniyor,Haberleşme hattı sonlandırma problemi,Elektrik/Elektronik,0.81,3.24
+85,2026-03-22,Yazılım ve Haberleşme,Fonksiyonun yazılım komutuna gecikmeli veya hatalı tepki vermesi,4,4,4.0,Orta,İnceleniyor,Kontrol ünitesi yazılım uyumsuzluğu,Yazılım/Haberleşme,0.6,2.4
+86,2026-03-23,Gövde ve İç Trim,Panel temas veya sürtünme sesi,1,3,1.6,Orta,Çözüldü,Panel temas ve tolerans problemi,Montaj/Tolerans,0.84,1.344
+87,2026-03-26,HVAC,Hedef kabin sıcaklığına geç ulaşılması,2,4,2.6,Düşük,Çözüldü,Düşük soğutucu akışkan seviyesi,Termal/Akışkan,0.86,2.236
+88,2026-04-03,Motor ve Aktarma Sistemi,Tahrik sistemi sıcaklık veya soğutma uyarısı,5,5,5.0,Yüksek,Doğrulama Bekliyor,Soğutma devresi performans düşüşü,Termal/Akışkan,0.83,4.15
+89,2026-04-05,Motor ve Aktarma Sistemi,Tahrik sistemi sıcaklık veya soğutma uyarısı,5,5,5.0,Yüksek,İnceleniyor,Tahrik sensörü sinyal kararsızlığı,Sensör/Kalibrasyon,0.9,4.5
+90,2026-04-05,HVAC,Yetersiz kabin soğutma performansı,2,5,2.9,Orta,Çözüldü,Düşük soğutucu akışkan seviyesi,Termal/Akışkan,0.81,2.349
+91,2026-04-05,Elektrik ve Elektronik,Elektronik bileşende geçici enerji kesintisi,4,4,4.0,Düşük,Çözüldü,Düşük besleme gerilimi,Elektrik/Elektronik,0.79,3.16
+91,2026-04-05,Elektrik ve Elektronik,Elektronik bileşende geçici enerji kesintisi,4,4,4.0,Düşük,Çözüldü,Kablo demeti temas problemi,Elektrik/Elektronik,0.68,2.72
+92,2026-04-10,Yazılım ve Haberleşme,Aralıklı CAN haberleşme kesintisi,4,4,4.0,Düşük,Çözüldü,CAN haberleşme kesintisi,Yazılım/Haberleşme,0.82,3.28
+93,2026-04-15,Gövde ve İç Trim,İç trim titreşim veya tıkırtı sesi,1,4,1.9,Düşük,İnceleniyor,Panel temas ve tolerans problemi,Montaj/Tolerans,0.92,1.748
+94,2026-04-16,HVAC,İklimlendirme sisteminin aralıklı devre dışı kalması,3,5,3.6,Yüksek,Doğrulama Bekliyor,Kablo demeti temas problemi,Elektrik/Elektronik,0.95,3.42
+95,2026-04-19,Gövde ve İç Trim,Bağlantı gevşekliğine bağlı gövde sesi,2,4,2.6,Düşük,Çözüldü,Bağlantı elemanı tork yetersizliği,Montaj/Tolerans,0.97,2.522
+96,2026-04-21,HVAC,İklimlendirme sisteminin aralıklı devre dışı kalması,3,5,3.6,Orta,Çözüldü,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.79,2.844
+96,2026-04-21,HVAC,İklimlendirme sisteminin aralıklı devre dışı kalması,3,5,3.6,Orta,Çözüldü,HVAC sensörü ölçüm sapması,Sensör/Kalibrasyon,0.62,2.232
+97,2026-04-22,Elektrik ve Elektronik,Yardımcı elektrik devresinde düzensiz çalışma,2,3,2.3,Orta,Çözüldü,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.93,2.139
+97,2026-04-22,Elektrik ve Elektronik,Yardımcı elektrik devresinde düzensiz çalışma,2,3,2.3,Orta,Çözüldü,Düşük besleme gerilimi,Elektrik/Elektronik,0.61,1.403
+98,2026-04-23,Yazılım ve Haberleşme,Aralıklı CAN haberleşme kesintisi,4,4,4.0,Yüksek,İnceleniyor,CAN haberleşme kesintisi,Yazılım/Haberleşme,0.84,3.36
+99,2026-04-25,Fren Sistemi,Düşük hızda anormal fren sesi,3,4,3.3,Orta,İnceleniyor,Düzensiz fren balatası aşınması,Bakım/Aşınma,0.93,3.069
+100,2026-04-25,Elektrik ve Elektronik,Yardımcı elektrik devresinde düzensiz çalışma,2,3,2.3,Orta,İnceleniyor,Kablo demeti temas problemi,Elektrik/Elektronik,0.93,2.139
+101,2026-05-09,Yazılım ve Haberleşme,Yeniden başlatma sonrası kaybolan haberleşme hatası,3,3,3.0,Orta,Doğrulama Bekliyor,CAN haberleşme kesintisi,Yazılım/Haberleşme,0.84,2.52
+102,2026-05-14,Yazılım ve Haberleşme,Kontrol üniteleri arasında yazılım uyumsuzluğu,4,4,4.0,Yüksek,Çözüldü,Kontrol ünitesi yazılım uyumsuzluğu,Yazılım/Haberleşme,0.84,3.36
+103,2026-05-19,Motor ve Aktarma Sistemi,Tahrik sistemi sıcaklık veya soğutma uyarısı,5,5,5.0,Yüksek,İnceleniyor,Soğutma devresi performans düşüşü,Termal/Akışkan,0.8,4.0
+104,2026-05-23,Elektrik ve Elektronik,Gösterge veya kontrol panelinin geçici devre dışı kalması,4,5,4.3,Orta,Doğrulama Bekliyor,Kablo demeti temas problemi,Elektrik/Elektronik,0.91,3.913
+105,2026-05-26,Fren Sistemi,Fren pedalında sertlik veya gecikmeli tepki,5,5,5.0,Yüksek,Doğrulama Bekliyor,Fren sensörü kalibrasyon problemi,Sensör/Kalibrasyon,0.93,4.65
+106,2026-05-27,HVAC,Yolcu hava kanallarında düşük hava debisi,2,4,2.6,Orta,Doğrulama Bekliyor,HVAC filtresi tıkanıklığı,Bakım/Aşınma,0.83,2.158
+107,2026-06-02,HVAC,Yolcu hava kanallarında düşük hava debisi,2,4,2.6,Orta,Doğrulama Bekliyor,Düşük soğutucu akışkan seviyesi,Termal/Akışkan,0.94,2.444
+108,2026-06-03,Elektrik ve Elektronik,Gösterge veya kontrol panelinin geçici devre dışı kalması,4,5,4.3,Yüksek,Çözüldü,Gevşek elektrik konnektörü,Elektrik/Elektronik,0.89,3.827
+108,2026-06-03,Elektrik ve Elektronik,Gösterge veya kontrol panelinin geçici devre dışı kalması,4,5,4.3,Yüksek,Çözüldü,Kablo demeti temas problemi,Elektrik/Elektronik,0.56,2.408
+109,2026-06-03,HVAC,Yolcu hava kanallarında düşük hava debisi,2,4,2.6,Düşük,İnceleniyor,HVAC filtresi tıkanıklığı,Bakım/Aşınma,0.95,2.47
+109,2026-06-03,HVAC,Yolcu hava kanallarında düşük hava debisi,2,4,2.6,Düşük,İnceleniyor,HVAC sensörü ölçüm sapması,Sensör/Kalibrasyon,0.7,1.82
+110,2026-06-05,Gövde ve İç Trim,Panel temas veya sürtünme sesi,1,3,1.6,Orta,İnceleniyor,Panel temas ve tolerans problemi,Montaj/Tolerans,0.81,1.296
+111,2026-06-06,Yazılım ve Haberleşme,Aralıklı CAN haberleşme kesintisi,4,4,4.0,Yüksek,Doğrulama Bekliyor,Haberleşme hattı sonlandırma problemi,Elektrik/Elektronik,0.97,3.88
+112,2026-06-09,Kapı Sistemi,Kapalı konum bilgisinin alınamaması,4,4,4.0,Yüksek,Doğrulama Bekliyor,Düşük pnömatik kapı basıncı,Pnömatik/Hidrolik,0.96,3.84
+113,2026-06-11,Yazılım ve Haberleşme,Aralıklı CAN haberleşme kesintisi,4,4,4.0,Orta,Doğrulama Bekliyor,CAN haberleşme kesintisi,Yazılım/Haberleşme,0.85,3.4
+114,2026-06-12,Yazılım ve Haberleşme,Yeniden başlatma sonrası kaybolan haberleşme hatası,3,3,3.0,Düşük,İnceleniyor,CAN haberleşme kesintisi,Yazılım/Haberleşme,0.91,2.73
+115,2026-06-16,Motor ve Aktarma Sistemi,Tahrik sistemi tepkisinde düzensizlik,4,5,4.3,Yüksek,Doğrulama Bekliyor,Aktarma bağlantısı ayar problemi,Mekanik,0.82,3.526
+116,2026-06-18,Gövde ve İç Trim,Panel temas veya sürtünme sesi,1,3,1.6,Orta,Çözüldü,Gevşek iç trim bağlantısı,Montaj/Tolerans,0.94,1.504
+117,2026-06-19,Yazılım ve Haberleşme,Yeniden başlatma sonrası kaybolan haberleşme hatası,3,3,3.0,Yüksek,Doğrulama Bekliyor,Kontrol ünitesi yazılım uyumsuzluğu,Yazılım/Haberleşme,0.9,2.7
+118,2026-06-19,Batarya ve Şarj Sistemi,Batarya sıcaklık sensörü ölçüm farkı,5,4,4.7,Yüksek,Doğrulama Bekliyor,Batarya sıcaklık sensörü sapması,Sensör/Kalibrasyon,0.95,4.465
+119,2026-06-25,Gövde ve İç Trim,Panel temas veya sürtünme sesi,1,3,1.6,Orta,İnceleniyor,Panel temas ve tolerans problemi,Montaj/Tolerans,0.95,1.52
+120,2026-06-25,Fren Sistemi,Düşük hızda anormal fren sesi,3,4,3.3,Yüksek,İnceleniyor,Düzensiz fren balatası aşınması,Bakım/Aşınma,0.93,3.069

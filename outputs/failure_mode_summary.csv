@@ -1,0 +1,27 @@
+﻿category_name,failure_mode_name,safety_impact_score,customer_impact_score,combined_impact_score,complaint_count,high_severity_count,unresolved_count,impact_priority_score
+Yazılım ve Haberleşme,Aralıklı CAN haberleşme kesintisi,4,4,4.0,9,4,4,36.0
+Motor ve Aktarma Sistemi,Tahrik sistemi sıcaklık veya soğutma uyarısı,5,5,5.0,7,6,3,35.0
+Elektrik ve Elektronik,Elektronik bileşende geçici enerji kesintisi,4,4,4.0,6,2,0,24.0
+Elektrik ve Elektronik,Gösterge veya kontrol panelinin geçici devre dışı kalması,4,5,4.3,5,3,1,21.5
+Gövde ve İç Trim,Bağlantı gevşekliğine bağlı gövde sesi,2,4,2.6,8,1,0,20.8
+HVAC,Yetersiz kabin soğutma performansı,2,5,2.9,7,0,0,20.3
+Fren Sistemi,Fren pedalında sertlik veya gecikmeli tepki,5,5,5.0,4,3,1,20.0
+Yazılım ve Haberleşme,Fonksiyonun yazılım komutuna gecikmeli veya hatalı tepki vermesi,4,4,4.0,5,2,2,20.0
+Gövde ve İç Trim,İç trim titreşim veya tıkırtı sesi,1,4,1.9,9,0,1,17.1
+Yazılım ve Haberleşme,Kontrol üniteleri arasında yazılım uyumsuzluğu,4,4,4.0,4,4,0,16.0
+HVAC,Yolcu hava kanallarında düşük hava debisi,2,4,2.6,6,0,5,15.6
+Yazılım ve Haberleşme,Yeniden başlatma sonrası kaybolan haberleşme hatası,3,3,3.0,5,1,3,15.0
+HVAC,İklimlendirme sisteminin aralıklı devre dışı kalması,3,5,3.6,4,2,1,14.4
+Gövde ve İç Trim,Panel temas veya sürtünme sesi,1,3,1.6,9,1,2,14.4
+Fren Sistemi,Düşük hızda anormal fren sesi,3,4,3.3,4,1,2,13.2
+HVAC,Hedef kabin sıcaklığına geç ulaşılması,2,4,2.6,5,0,1,13.0
+Kapı Sistemi,Kapalı konum bilgisinin alınamaması,4,4,4.0,3,2,1,12.0
+Motor ve Aktarma Sistemi,Motor veya tahrik sisteminde güç kaybı,5,5,5.0,2,1,0,10.0
+Fren Sistemi,Tekrarlı frenlemede titreşim veya düzensiz tepki,5,5,5.0,2,1,0,10.0
+Elektrik ve Elektronik,Aralıklı elektrik sistemi uyarısı,3,4,3.3,3,2,1,9.9
+Elektrik ve Elektronik,Yardımcı elektrik devresinde düzensiz çalışma,2,3,2.3,4,0,1,9.2
+Elektrik ve Elektronik,Sensör besleme gerilimi uyarısı,3,3,3.0,3,0,0,9.0
+Motor ve Aktarma Sistemi,Tahrik sistemi tepkisinde düzensizlik,4,5,4.3,2,1,1,8.6
+Motor ve Aktarma Sistemi,Aktarma bağlantısında titreşim,4,4,4.0,2,0,0,8.0
+Batarya ve Şarj Sistemi,Batarya sıcaklık sensörü ölçüm farkı,5,4,4.7,1,1,1,4.7
+Kapı Sistemi,Kapının kapanma komutuna tepki vermemesi,4,5,4.3,1,0,0,4.3

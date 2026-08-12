@@ -1,0 +1,23 @@
+﻿root_cause_name,cause_type,related_complaint_count,average_confidence,weighted_priority_score,weighted_percentage,cumulative_weighted_percentage
+Gevşek elektrik konnektörü,Elektrik/Elektronik,13,0.86,11.15,9.37,9.37
+Kablo demeti temas problemi,Elektrik/Elektronik,14,0.78,10.91,9.17,18.53
+Bağlantı elemanı tork yetersizliği,Montaj/Tolerans,11,0.84,9.26,7.78,26.31
+Panel temas ve tolerans problemi,Montaj/Tolerans,10,0.88,8.77,7.37,33.68
+Kontrol ünitesi yazılım uyumsuzluğu,Yazılım/Haberleşme,10,0.85,8.52,7.16,40.84
+Gevşek iç trim bağlantısı,Montaj/Tolerans,10,0.82,8.23,6.91,47.76
+Düşük soğutucu akışkan seviyesi,Termal/Akışkan,10,0.78,7.81,6.56,54.32
+HVAC filtresi tıkanıklığı,Bakım/Aşınma,9,0.83,7.48,6.28,60.6
+Düşük besleme gerilimi,Elektrik/Elektronik,9,0.81,7.25,6.09,66.69
+CAN haberleşme kesintisi,Yazılım/Haberleşme,7,0.86,6.0,5.04,71.74
+HVAC sensörü ölçüm sapması,Sensör/Kalibrasyon,6,0.77,4.6,3.86,75.6
+Düzensiz fren balatası aşınması,Bakım/Aşınma,5,0.91,4.55,3.82,79.42
+Tahrik sensörü sinyal kararsızlığı,Sensör/Kalibrasyon,5,0.86,4.31,3.62,83.04
+Haberleşme hattı sonlandırma problemi,Elektrik/Elektronik,5,0.74,3.68,3.09,86.14
+Soğutma devresi performans düşüşü,Termal/Akışkan,4,0.84,3.36,2.82,88.96
+Fren hattı basınç sapması,Pnömatik/Hidrolik,4,0.73,2.92,2.45,91.41
+Aktarma bağlantısı ayar problemi,Mekanik,4,0.7,2.82,2.37,93.78
+Fren sensörü kalibrasyon problemi,Sensör/Kalibrasyon,3,0.94,2.81,2.36,96.14
+Kapı mekanizması sürtünmesi,Mekanik,2,0.86,1.72,1.45,97.59
+Düşük pnömatik kapı basıncı,Pnömatik/Hidrolik,1,0.96,0.96,0.81,98.4
+Kapı sensörü hizasızlığı,Sensör/Kalibrasyon,1,0.96,0.96,0.81,99.2
+Batarya sıcaklık sensörü sapması,Sensör/Kalibrasyon,1,0.95,0.95,0.8,100.0
